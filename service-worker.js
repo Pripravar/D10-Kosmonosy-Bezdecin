@@ -6,7 +6,7 @@
    ════════════════════════════════════════════════════════════════ */
 
 // VERZE cache - při změně příště zvedni, ať si telefony stáhnou novou verzi.
-const CACHE_VERSION = 'd10-kosmonosy-bezdecin-v25-2026-11-19-schvaleniGpsPrepinac';
+const CACHE_VERSION = 'd10-kosmonosy-bezdecin-v26-2026-12-11-dodakStazeni';
 
 const CORE_ASSETS = [
   './',
